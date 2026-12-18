@@ -1,4 +1,4 @@
-﻿
+
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
@@ -165,7 +165,7 @@ def make_rss_url(query):
     encoded = urllib.parse.quote(query)
 
     return (
-        "https://news.google.com/rss/search?"
+        "https://news.google.com/rss/search?q="
         + encoded
         + "&hl=ko&gl=KR&ceid=KR:ko"
     )
@@ -216,10 +216,45 @@ def download_rss(url):
 
 
 # ==================================================
+# 뉴스 국가 및 산업 주제 판별
+# ==================================================
+
+def get_query_metadata(category, query):
+    """검색어 문맥을 이용해 국가와 산업 주제를 기록합니다."""
+    q = (query or "").lower()
+    country = "global"
+    topic = None
+
+    if any(word in q for word in ["한국", "코스피", "코스닥", "south korea", "korean", "한국은행"]):
+        country = "kr"
+    elif any(word in q for word in ["미국", "s&p500", "나스닥", "다우존스", "us stock", "u.s.", "federal reserve", "미 연준"]):
+        country = "us"
+
+    topic_rules = [
+        ("반도체·전자", ["반도체", "hbm", "gpu", "파운드리", "semiconductor", "chip"]),
+        ("인공지능", ["인공지능", "생성형 ai", "artificial intelligence", " ai "]),
+        ("로봇·자율주행", ["로봇", "휴머노이드", "자율주행", "robot", "autonomous"]),
+        ("통신·RF", ["6g", "통신", "rf", "telecommunications"]),
+        ("배터리·에너지", ["배터리", "전기차", "에너지", "battery", "energy"]),
+        ("방산·항공우주", ["방산", "항공우주", "defense", "aerospace"]),
+    ]
+    if category == "tech":
+        padded = " " + q + " "
+        for label, words in topic_rules:
+            if any(word in padded for word in words):
+                topic = label
+                break
+
+    return {"country": country, "topic": topic}
+
+
+# ==================================================
 # RSS 파싱
 # ==================================================
 
-def parse_rss(xml_data, category):
+def parse_rss(xml_data, category, query=""):
+
+    query_metadata = get_query_metadata(category, query)
 
     root = ET.fromstring(xml_data)
 
@@ -267,6 +302,8 @@ def parse_rss(xml_data, category):
             "id": make_id(title, link),
             "category": category,
             "category_name": CATEGORIES[category]["name"],
+            "country": query_metadata["country"],
+            "topic": query_metadata["topic"],
             "title": title,
             "summary": summary,
             "link": link,
@@ -324,7 +361,8 @@ def collect_category(category):
 
             items = parse_rss(
                 xml_data,
-                category
+                category,
+                query
             )
 
             collected.extend(items)
