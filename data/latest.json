@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 17:50 KST",
-  "generated_at_utc": "2026-12-18T08:49:19.470907+00:00",
+  "updated_at": "2026-12-18 17:59 KST",
+  "generated_at_utc": "2026-12-18T08:58:45.575872+00:00",
   "total_items": 94,
   "categories": {
     "economy": {
       "name": "경제",
-      "count": 16
+      "count": 15
     },
     "stock": {
       "name": "주식",
@@ -21,7 +21,7 @@
     },
     "tech": {
       "name": "기술·산업",
-      "count": 18
+      "count": 19
     }
   },
   "items": [
@@ -746,6 +746,18 @@
       "published": "2026-12-17T21:00:27+00:00"
     },
     {
+      "id": "7bbef3cc94c45c19",
+      "category": "stock",
+      "category_name": "주식",
+      "country": "us",
+      "topic": null,
+      "title": "赵长鹏现身 BNB Standard 纳斯达克上市敲钟现场 - CryptoRank",
+      "summary": "赵长鹏现身 BNB Standard 纳斯达克上市敲钟现场 CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EVjdKRTRCR3FFUlBobjJNLTAxdEJwUVVWYUQ0RnJQdjFCbE5RRzBoOHV3SGNVcWhRMVBMSXVEcDdnTGRGbml1cDFseWFCMWdFWmtTVlg0Mlk?oc=5",
+      "source": "CryptoRank",
+      "published": "2026-12-17T20:28:55+00:00"
+    },
+    {
       "id": "db79377547bb805e",
       "category": "economy",
       "category_name": "경제",
@@ -792,6 +804,18 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOek1yektPaTBDNGhzT3dMajNuUmRQZXAxWG5RTWFuakczLUkwLTZfbUVWdW55eGthZ3VpSUtjZHFGVnJsem4tTHNHVnp1b2R4LVMxT0FaLUdacjRrelhhMzRiWHlIc19fVlF5dEo2MFVpeGJKMWYwS1hndEtpVXVYQ044Vk9YWFFTVFNvck93cUI3em1hTWptQXZCUjZiNjVZZ2RVdnl4QlhTMnJqTjhjaUM5bF9yZDhDbmRDajVvQVpSTnllY3VKUlVoNERsTDJURFE?oc=5",
       "source": "tmgm.com",
       "published": "2026-12-17T11:43:43+00:00"
+    },
+    {
+      "id": "696411d9c19ef0b2",
+      "category": "tech",
+      "category_name": "기술·산업",
+      "country": "global",
+      "topic": "로봇·자율주행",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - mauto.danawa.com",
+      "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼 mauto.danawa.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjFBVWd5dDNzVllmLXFHT1ZKWEhkOVF2Tngyc2pwcm1ES2g5bGpXakRSRVFIS01Jd2pfdng0SlF2SW5Mek81M1BMck84TzJsMGt1UVQ1U1A5eXUyME5XSnp0bC0xQzc1VjNaRG04aEZhN1VOTjBXMlZFa1ZrajB5REZOZVVrWmdmNzJyWg?oc=5",
+      "source": "mauto.danawa.com",
+      "published": "2026-12-17T10:15:32+00:00"
     },
     {
       "id": "9a4df4e2ac1b5437",
@@ -950,18 +974,6 @@
       "published": "2026-12-17T02:57:47+00:00"
     },
     {
-      "id": "e33306de97f99f41",
-      "category": "economy",
-      "category_name": "경제",
-      "country": "global",
-      "topic": null,
-      "title": "Bank of Korea Department Heads Demand Halt to Relocation Plan - Seoul Economic Daily",
-      "summary": "Bank of Korea Department Heads Demand Halt to Relocation Plan Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzRTVnM0a0JVUjNjMmZXcWdlcU15cGFGWkcyV1B5WHA4dzVwbS1JYktTeU1GSTRoOF9OdEtaNWcxckQ3UVJmTDRMaUllSWVsSG9iM2NMeU5NRVc4NlJaejdlWmp6OFN4WjZUSmFKYjlBTzNXVF8xalZ6cXZab05IdHoxeTBDVktoY3VRRmZ4ckpCcjc5VWJZOGJrR0VrcFU?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-17T01:53:27+00:00"
-    },
-    {
       "id": "45df6440fd3b4444",
       "category": "stock",
       "category_name": "주식",
@@ -1068,18 +1080,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lY2UzbXJUMlBIWjVuLUtpZ0NoeVZkTkp5bE1VSmd3dHNDWjdteEIyOUl3TWN1emNlb0VkTXJsYWJZN29QQWlacHA3TkQxLUlJUXZzY1B0SlJpVHdoWHdPS21Yc0pHeFJhbFlZa2MzZE7SAXRBVV95cUxPeHNkb2VTdjBoYWVLakUwWUZ6VmtEdGNKSElHZGpJWUN6bDhLWnlIVjdVdk1GMzFYUnpWbGY0d2lfTXB3RmhKWFZiYWxkejRfbkxGYXJ0Q1c0OUJab1dqMlhyMDFFSmtGai16WVd1M3NDZ2xDeA?oc=5",
       "source": "뉴스클레임",
       "published": "2026-12-16T21:35:50+00:00"
-    },
-    {
-      "id": "d62fe06bd00d33d3",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "\"한미 증시, 내년 상반기 반등 전망…미 경기 확장·실질금리 플러스 우호적\" - 뉴시스",
-      "summary": "\"한미 증시, 내년 상반기 반등 전망…미 경기 확장·실질금리 플러스 우호적\" 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQkJxbE9oQlBaLWxMSzJ4Tk5JR1EySDM5WW1mNnB1NXN5WXhsTXJ0TGR6TXhpZUdQV3dpV1Z4c2ZXTWFwYm52Q3FIZXpNbjhQSGx4eXZhTnhTS0VrOVU2X9IBeEFVX3lxTE5Ia3lOeV9GN2JhQm5DMkNVcTRqX2NEeVhFUFBmc3dRVVlsbEo4MjNpUFZNSjdINWRra2N1a0dxaWZxRUV4cHlkTHR5MmZuR3ZfRmdhVWs4NUxsMHd1VlZYSElQSXJSN2dSVWtIVXFYdEExRWw3Y3RJUA?oc=5",
-      "source": "뉴시스",
-      "published": "2026-12-16T18:00:00+00:00"
     },
     {
       "id": "4616b1a77fcb02bf",
