@@ -198,10 +198,16 @@ def build_market_stats(country, period):
 # 시장 관련 뉴스 정리
 # ==================================================
 
-def get_market_news(items, category):
+def get_market_news(items, country):
+    """새 category/country 구조와 이전 us/kr 구조를 모두 지원합니다."""
+    market_categories = {"stock", "economy", "policy"}
     selected = [
         item for item in items
-        if item.get("category") == category
+        if (
+            item.get("country") == country
+            and item.get("category") in market_categories
+        )
+        or item.get("category") == country
     ]
 
     selected.sort(
