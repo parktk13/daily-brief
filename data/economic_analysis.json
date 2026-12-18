@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 11:33 KST",
-  "source_updated_at": "2026-12-18 11:33 KST",
+  "updated_at": "2026-12-18 17:48 KST",
+  "source_updated_at": "2026-12-18 17:48 KST",
   "success_count": 9,
   "overview": "미국과 한국의 금리·물가·고용·환율 등 수집된 경제지표를 바탕으로 작성한 자동 분석입니다. 지표의 관측 기준일이 서로 다를 수 있으므로 각 기준일과 갱신 상태를 함께 확인하세요.",
   "countries": {
@@ -104,12 +104,12 @@
         },
         {
           "name": "국고채 3년 금리",
-          "value": 3.51,
+          "value": 3.543,
           "unit": "연%",
-          "as_of": "20261217",
+          "as_of": "20261218",
           "source": "한국은행 ECOS",
           "source_url": "https://ecos.bok.or.kr/",
-          "change": "직전 관측 대비 상승 0.035%p",
+          "change": "직전 관측 대비 상승 0.033%p",
           "freshness": "참고 갱신 기준 이내"
         },
         {

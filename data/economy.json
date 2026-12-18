@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 11:33 KST",
-  "generated_at_utc": "2026-12-18T02:33:10.578813+00:00",
+  "updated_at": "2026-12-18 17:48 KST",
+  "generated_at_utc": "2026-12-18T08:48:37.638860+00:00",
   "collection_date": "2026-12-18",
   "source_count": 2,
   "success_count": 9,
@@ -8770,32 +8770,32 @@
       "frequency_name": "일간",
       "unit": "연 %",
       "latest": {
+        "date": "20261218",
+        "value": 3.543,
+        "unit": "연%"
+      },
+      "previous_observation": {
         "date": "20261217",
         "value": 3.51,
         "unit": "연%"
       },
-      "previous_observation": {
-        "date": "20261216",
-        "value": 3.475,
-        "unit": "연%"
-      },
       "change_from_previous": {
-        "reference_date": "20261216",
-        "reference_value": 3.475,
-        "difference": 0.035,
-        "percent_change": 1.0072,
+        "reference_date": "20261217",
+        "reference_value": 3.51,
+        "difference": 0.033,
+        "percent_change": 0.9402,
         "unit": "연%",
         "difference_label": "%p"
       },
       "year_over_year": {
-        "reference_date": "20251217",
-        "reference_value": 2.996,
-        "difference": 0.514,
-        "percent_change": 17.1562,
+        "reference_date": "20251218",
+        "reference_value": 2.967,
+        "difference": 0.576,
+        "percent_change": 19.4135,
         "unit": "연%",
         "difference_label": "%p"
       },
-      "observation_age_days": 1,
+      "observation_age_days": 0,
       "freshness_status": "normal",
       "freshness_limit_days": 14,
       "observations": [
@@ -12462,6 +12462,11 @@
         {
           "date": "20261217",
           "value": 3.51,
+          "unit": "연%"
+        },
+        {
+          "date": "20261218",
+          "value": 3.543,
           "unit": "연%"
         }
       ],
