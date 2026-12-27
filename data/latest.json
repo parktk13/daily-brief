@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-26 12:09 KST",
-  "generated_at_utc": "2026-12-26T03:08:20.301432+00:00",
-  "total_items": 81,
+  "updated_at": "2026-12-27 11:41 KST",
+  "generated_at_utc": "2026-12-27T02:40:16.540980+00:00",
+  "total_items": 68,
   "categories": {
     "economy": {
       "name": "경제",
-      "count": 6
+      "count": 5
     },
     "stock": {
       "name": "주식",
-      "count": 15
+      "count": 9
     },
     "assets": {
       "name": "자산",
@@ -17,7 +17,7 @@
     },
     "policy": {
       "name": "정책",
-      "count": 20
+      "count": 14
     },
     "tech": {
       "name": "기술·산업",
@@ -26,28 +26,124 @@
   },
   "items": [
     {
-      "id": "1cd3b3529f49f7ef",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "kr",
-      "topic": null,
-      "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변수로 - 헤럴드경제",
-      "summary": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변수로 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OEFBLUVKUktQN2VZTjhoQ3lpczJFajZlVFhScGJXZlZtVVFnM3daM1hjcVNQU3JucVktLWNBaDBjMEJnaXVFZVllNjhNQ1VfMDJZN3Rn?oc=5",
-      "source": "헤럴드경제",
-      "published": "2026-12-26T02:50:00+00:00"
-    },
-    {
-      "id": "6a3cfa5a3128d46f",
+      "id": "c2db38f3d7322900",
       "category": "assets",
       "category_name": "자산",
       "country": "global",
       "topic": null,
-      "title": "오늘 12월 26일 금 가격: 1개월 만에 급등, 구매자 여전히 350만 동/량 손실 - Laodong.vn",
-      "summary": "오늘 12월 26일 금 가격: 1개월 만에 급등, 구매자 여전히 350만 동/량 손실 Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDlkV0hiSmN0Z3FQQ0l6eDlWdml5Ylp1a2JPZDR3a2pEU09ubTEtUXFQRG83ZEVkOFNiM0o5TmJ6T01uNUtMdHZTcUhTV0U5VU95dUpZMVFNV2pqN3pBODdZS1VtMWpQek80UXRyR0hlbGdrZmt3T2d5d01RWEN2UmJGdjdUY3k1cElZcGpBUFhjcFRJQ05kQ1B1SWlSLWJ2NnJrUmVmOFJlSnRuNVgzRzQwb2YxOTNObHF2U1plNTMyZ0R4R0xuRFVud0k?oc=5",
+      "title": "12월 27일 금 및 외환 시세: 전문가, 2027년 상반기 세계 금 시세 예측 - Laodong.vn",
+      "summary": "12월 27일 금 및 외환 시세: 전문가, 2027년 상반기 세계 금 시세 예측 Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDZUNHN2MVQ3Y3U2WEdCZDBnRFhka0U2SjIwMVA2ZTJ3ekNfbVNvc0RhTEE1M3ZXMEpmM2xORE1GNnJ1SjFvemRmU0EzQkRCZWpVZWNJVk9mUjlsNmgtQlctUDByOGRvZEFDY2FsLVktbEdMQTRCcDM5Z1V1NkFNNnB2VWlRbDVTOTRDYUxWeVNJaDdQOVpNalBZMnlqUFdVcGxoUUZqWXg4emVTTk0tcGFxeWJMYVo3ZkhzbFVNSlBTV1hy?oc=5",
       "source": "Laodong.vn",
-      "published": "2026-12-26T02:49:50+00:00"
+      "published": "2026-12-27T02:30:00+00:00"
+    },
+    {
+      "id": "5ec2d79d080e8249",
+      "category": "assets",
+      "category_name": "자산",
+      "country": "us",
+      "topic": null,
+      "title": "세계 집값 올랐다는데…물가 빼니 16분기째 하락 - 전남일보|진일보",
+      "summary": "세계 집값 올랐다는데…물가 빼니 16분기째 하락 전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53cG50eEVnQWcyMnFaUlUyX1I3VXh4dC1hT0NtT2lKc09iVnJXUHhYZUQ4cEItWVpMdTBGWjY5ME1fQl9RYndpWXNndVVCaUhQZmFKcl9hODFRQTM5dUhTb3YyUFJSNmxaRkMyOUF3MA?oc=5",
+      "source": "전남일보|진일보",
+      "published": "2026-12-27T02:16:58+00:00"
+    },
+    {
+      "id": "157a5c0a53c370c6",
+      "category": "assets",
+      "category_name": "자산",
+      "country": "global",
+      "topic": null,
+      "title": "[금시세] 국제 금값, 금시세 1돈 얼마? - 게임톡",
+      "summary": "[금시세] 국제 금값, 금시세 1돈 얼마? 게임톡",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tbTRBQlJ1QXhXeFI4aktQT1FOSDVFeUxuR2hhblM5MTExN09qU0VwREs3cnZmQlduT0xKN1JVVF9mU1k5VDdhNXNkTDdLYmJNcVUxakJiN1dmZExWTWhxc1B4dHBNcnUtaWFBaA?oc=5",
+      "source": "게임톡",
+      "published": "2026-12-27T01:14:35+00:00"
+    },
+    {
+      "id": "b338f1a204398c4c",
+      "category": "assets",
+      "category_name": "자산",
+      "country": "kr",
+      "topic": null,
+      "title": "아파트 월세 100만원 시대, 주거비 부담 커진다 - 매일일보",
+      "summary": "아파트 월세 100만원 시대, 주거비 부담 커진다 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ER2NDX2xEN0h0bU9xTDFvWFBmWlMtUm5CRGlhYWpOVVdNb1ZTU1Y4RHB6VF9qMkdCNjJ0dFlYa2xvMnd2ZnJlalNOTnNYSXFRc2dCd2d2Z0pxRkNqUEhqX0FNTlI?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "id": "5b6096aca0a448ef",
+      "category": "tech",
+      "category_name": "기술·산업",
+      "country": "global",
+      "topic": "배터리·에너지",
+      "title": "[2026결산⑩/배터리] 전기차 빈자리 채운 ESS…보조금 없는 수익화 과제로 - 디지털투데이",
+      "summary": "[2026결산⑩/배터리] 전기차 빈자리 채운 ESS…보조금 없는 수익화 과제로 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYU00c0o5VjBvZXJoLXR4Qjk4WTFZUi0wTHc5ZVNjcW5PWElyUUZPdW5iY3Rpb1hpSTdkdWtuN1RJeHZCMXJQRHpZZlNGNWtnT0JiMFlYMWpIaVVGUFZWcjBoa1kzLTNYWXpfRFVRUS1MUkk?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-26T23:30:00+00:00"
+    },
+    {
+      "id": "7c1371f682f93c39",
+      "category": "assets",
+      "category_name": "자산",
+      "country": "global",
+      "topic": null,
+      "title": "12월 27일 오전 금 시세 업데이트: 금 가격, 최고점에서 33% 하락 - Laodong.vn",
+      "summary": "12월 27일 오전 금 시세 업데이트: 금 가격, 최고점에서 33% 하락 Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamZ0MndBeC10LXllYjFTXzJMTHRDZGJBbG56TjVjSm1ldG5lLUY5NHN0N3BIZTdEMzd3OXhvSEdBNEVMUEI5X19XYmcwZGotTzdpb2M2TXVqMjVucUk5cW1pb3FHc2hUb2dtR0NFY3FfOEhEeEVYSDFyTkdINkZ1LVpvTUt3MGVGTFg0ZlMybWpCNVZ4V2RDSHI1YmtwX0hKQlRneHdfQQ?oc=5",
+      "source": "Laodong.vn",
+      "published": "2026-12-26T23:00:00+00:00"
+    },
+    {
+      "id": "7e7f3781569f85cf",
+      "category": "stock",
+      "category_name": "주식",
+      "country": "kr",
+      "topic": null,
+      "title": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는 - 매일경제 마켓",
+      "summary": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vaEhHTW1VbEp0a3poR2VHdWptMW43eTliVHpMaU9nam8wUW9welk2dzJzdnVKaFVUQ2lqVjdNZHN6VDdQNVdzbHVNZndIcDlGMVE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-26T21:00:02+00:00"
+    },
+    {
+      "id": "2834cbd47cf1cac1",
+      "category": "economy",
+      "category_name": "경제",
+      "country": "global",
+      "topic": null,
+      "title": "Greater Seoul Renters Face 7 Million Won Yearly Housing Costs, With More Hikes Ahead - Seoul Economic Daily",
+      "summary": "Greater Seoul Renters Face 7 Million Won Yearly Housing Costs, With More Hikes Ahead Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXBhWXlublQza3hFcGZMdGZtcTFzSFBFZlRvZ3EzdFFFNE5zMWlMcXpzd3RhdWZadFYyUm5sM2RGQXFSVkQtNVFzZVRUQnZTS3RSWW9uWVJxT0t5dENRMktRLUNrQ3VSVG1wdGQ3UkV2V2ZnWFVRdl84REMxemNkekpPbk5FajhHY2ZWZ1JaUWtvY0JnYVB3cDQ2OVh1aHVEb2c?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-26T07:54:19+00:00"
+    },
+    {
+      "id": "b2b80495302397ac",
+      "category": "tech",
+      "category_name": "기술·산업",
+      "country": "global",
+      "topic": "로봇·자율주행",
+      "title": "경상국립대, 자율주행·휴머노이드·협동로봇 실습으로 피지컬 AI 인재 양성 - 대학IN",
+      "summary": "경상국립대, 자율주행·휴머노이드·협동로봇 실습으로 피지컬 AI 인재 양성 대학IN",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CN0lZUldOOGFpYVdzQVVuUC1VTGJFNmhhWGtMTDlOWks4dEg0RW1zRUE5MlF5N0U0d2pPUm14RV9ISGFNZ1BOQkdmem43S0k2ay0zSTZJQVJGeWMxdS1sWHVCZVY4VW0zVTNZatIBcEFVX3lxTFBFVEttajktQjFlNHhHMmxnQ19HWURyWUFTYkNtU0dGaHRFaWxUb3B1VXNQSW02VndvVTB2ejJsTGpOME9IOF9CU1lESXl0OXNKQ0lNR2l1VkVDMnlWRkdnOWdSRjBRcllKdkY2SGRxNkg?oc=5",
+      "source": "대학IN",
+      "published": "2026-12-26T07:01:33+00:00"
+    },
+    {
+      "id": "09bf7bc0df5e9222",
+      "category": "assets",
+      "category_name": "자산",
+      "country": "global",
+      "topic": null,
+      "title": "오늘(26일) 금시세 보합세…순금 1돈 살 때 68만6000원 - 더페어",
+      "summary": "오늘(26일) 금시세 보합세…순금 1돈 살 때 68만6000원 더페어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOXZrclFBUmNqVm1rRlkzQkx1ME9VMVR5RVNvOXFmTGg0R3Z0MWFYUkphaW9rVFV4NEtocnc2Sm4yb2FSdVpUYnoyV3FVLUVnd1RUNnR1SEw0SmxxSTZhR01oN0xpeDZrOXh0blJuM0bSAXRBVV95cUxQbEh3M3VweUEyMjlMRFF4NjBzT0w2bGtaWlNENWdhZ2s1T2Z3bTNLQ3Q3UkVTOGU2Mm9TWGtpVUxlSHV5UU9fTFViWEFPUHVVTkw1SENhclAycEFmVFAzSUFLRkFfLU5fMTJGWF9vaHNyMENHaw?oc=5",
+      "source": "더페어",
+      "published": "2026-12-26T04:03:59+00:00"
     },
     {
       "id": "960fcca1988e08f4",
@@ -110,6 +206,30 @@
       "published": "2026-12-26T00:29:18+00:00"
     },
     {
+      "id": "0f55c16eb05013eb",
+      "category": "tech",
+      "category_name": "기술·산업",
+      "country": "global",
+      "topic": "배터리·에너지",
+      "title": "버티거나 무너지거나, 기로에 선 한국 배터리 산업 - 다나와 자동차",
+      "summary": "버티거나 무너지거나, 기로에 선 한국 배터리 산업 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeVVGZzYtTjJTbmJjVTdQd2lPZElUbS02b0ZyaHNHSDRKeTBpWVhTVVFxbHlaZll0NnUwRGd6aUNYZXVqX1pqVWRXcE04QXdNNy1lbVo1c1RJMS0zNThrcjRBR3JRTlhlZXB2T2l0WnIzd1RNWllBX0xGSS05d3NEcUhDekdBS1pfSF9OQnBRZnBMU2RSY1FXckpvMkJ5Yk5tOGFhTXpqd0EyNWFudFlvWE9GY3QyWHRKNzdfbDFSdC1qSEN4NmVPSERsQS1fSy1MVVFZNW12T1ZSQQ?oc=5",
+      "source": "다나와 자동차",
+      "published": "2026-12-25T23:26:02+00:00"
+    },
+    {
+      "id": "e5d9faf3299de423",
+      "category": "tech",
+      "category_name": "기술·산업",
+      "country": "global",
+      "topic": "배터리·에너지",
+      "title": "전기차에 울고 ESS에 웃었다…K배터리, 성장 전략 대전환 - 데일리한국",
+      "summary": "전기차에 울고 ESS에 웃었다…K배터리, 성장 전략 대전환 데일리한국",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRjIzNHRVR3Rmd2FiOE9Nc3JReHB5NjV1cjdqVGU1RVRobGQwZzB4bVF3dlBtTnVUVkJ4S0oxakw5V052WjFtTS1HaFc2TmRFWF9uZFJGcWJqSDFNY0NXbkZGVzJta1ZBNExCY0xPd9IBc0FVX3lxTFB5QlpvN2hqMFNSdHJ0S2JSNkNMbEdiWjB1dEpGbHBydm1uMkdRZUNuWnN0UUlLb2pabzBhcHcteEhOS0hIc1lWUmNoZU9YbHpGZklwR1p5TnRLdXZSMzNVSlBSSHI0TWo5X0p0dlJWcFBHeFE?oc=5",
+      "source": "데일리한국",
+      "published": "2026-12-25T23:00:00+00:00"
+    },
+    {
       "id": "d8eba3dbbf0bbc0e",
       "category": "assets",
       "category_name": "자산",
@@ -120,6 +240,18 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lZ0lrUDRPS3VOYVhIRkdRQXJjZTNFREQ0dE95ZkdqUnJDZk5meU1kb3pLekdXQkRiYlg5SktCbzdfLTFxaEdBdjRZdWdpOVVhd1ExUUJEVDdxUy1wY2lPS2x6Yw?oc=5",
       "source": "CBC뉴스",
       "published": "2026-12-25T17:30:58+00:00"
+    },
+    {
+      "id": "aab802bb824fa63b",
+      "category": "assets",
+      "category_name": "자산",
+      "country": "global",
+      "topic": null,
+      "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀” - 동아일보",
+      "summary": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀” 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wR3hpOGxZSlgyZTFiMzBIdGdCRjFiakxSdk9pQ0ZWRTUzV2ZRZ2dWTU9PZmozOEFfQUlBcW1kbE9YaTVBUjBjeDNZcHBqZmZxVXZSNFZGN0E2Nk54U0JGTWNzcjhsd1NuYXdVS3R5N0NMbXhRTWfSAWZBVV95cUxNelpjNS1aQmNhREJMVUIwQkFtZzBGWExoS3FOREU5d21fSVNKLXB3bFA1alBUZy0xUjNGZnZJb2t4MDRoTXliRXhwRmk2WDd4UmxrTkRIZnFQUW5qcnBubWlaUGVwUmc?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-25T16:40:00+00:00"
     },
     {
       "id": "68b17e1996a64b8b",
@@ -146,16 +278,16 @@
       "published": "2026-12-25T12:15:44+00:00"
     },
     {
-      "id": "5bee38ce6b7499d0",
-      "category": "assets",
-      "category_name": "자산",
-      "country": "global",
+      "id": "04b4ed786d370134",
+      "category": "policy",
+      "category_name": "정책",
+      "country": "kr",
       "topic": null,
-      "title": "12월 25일 마감 시세 금값: 국제 금값 상승, 국내 금값 횡보 - Laodong.vn",
-      "summary": "12월 25일 마감 시세 금값: 국제 금값 상승, 국내 금값 횡보 Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDZzcXdKSnc5Y0ZCZ2dKQllYVlJXdXp2Uk0zT0tYdU5Ba2c2Tk92ampZaGgxZ1h4bDJHVkt5M2UyODRKYlY2RnV0M3lvZWdGdEVrLW1uS3JaMm5WRGR6Mng1VUpVenNla1hOdVdwQWpWNTRIUDRfc1BhV3RMV3pGTmxRc09JVUNvVkh5Q0pkM1FUcGR4NG83MlZFZnJZWThlTTRwVzdsRjFrUkxWbmFWeERB?oc=5",
-      "source": "Laodong.vn",
-      "published": "2026-12-25T11:26:58+00:00"
+      "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변수로 - 헤럴드경제 미주판",
+      "summary": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변수로 헤럴드경제 미주판",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01ejBZYUlyS04wUlVFYnBuVHg5T1BuSlZHU2k4LVVqRmwxLUFPYW1UR3BkLW9YV2FNMmVYYWNLaHdCcXl3RmlpN3lpUW1pYUlURVNKMlNfTTlPcjJFd19PRQ?oc=5",
+      "source": "헤럴드경제 미주판",
+      "published": "2026-12-25T09:50:00+00:00"
     },
     {
       "id": "eac976d121d6c867",
@@ -168,18 +300,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VVWVmR0lDMFBMa09CVFpUTUw5NWNBT0tLZkVCbXdER0Y4QU1UTnFHaTFLbER6alVfMC1rbzM4UVRkTkxqTy0xYXI0VTBzN2tBOXo3MVRR?oc=5",
       "source": "위키트리",
       "published": "2026-12-25T08:43:00+00:00"
-    },
-    {
-      "id": "1d4d815d5d08f97c",
-      "category": "assets",
-      "category_name": "자산",
-      "country": "global",
-      "topic": null,
-      "title": "5594달러 찍고 35% 급락…안전자산 금의 배신인가, 숨 고르기인가 [2026년 金테크 어땠나] - 헤럴드경제",
-      "summary": "5594달러 찍고 35% 급락…안전자산 금의 배신인가, 숨 고르기인가 [2026년 金테크 어땠나] 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OZzJNSjJVcGdxX1pHaHp0ZkNUUzRtMzVVanl6XzFtRllVdi1rQUktTldvOE5uVTRYNlBad1NwOXhxbFVFWXMxQVJDSkgzNXdJdlZjdlJB?oc=5",
-      "source": "헤럴드경제",
-      "published": "2026-12-25T07:00:00+00:00"
     },
     {
       "id": "a711e2ef9e01416f",
@@ -230,16 +350,16 @@
       "published": "2026-12-25T04:05:08+00:00"
     },
     {
-      "id": "938a4d75c33a9cdc",
+      "id": "883134879877fe9e",
       "category": "policy",
       "category_name": "정책",
       "country": "global",
       "topic": null,
-      "title": "Bitcoin Jumps 5% on Christmas, Nears $50,000 - Seoul Economic Daily",
-      "summary": "Bitcoin Jumps 5% on Christmas, Nears $50,000 Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVUzRnk4cHlfUklMeDZKb1N0S1c0OGJHVnM2U3JHMFBDWEF5cG1WSHlYTWN6RmdjNV9oRTk3X2dobTZBMEtrUXhqenFyZnBLVUtQdHU3alBrOXpRaVZ6OGF3UXlhcmF2Y0l6cVhCbTZ4OVdHZEVOZzhSbUs5d0VodVhsM0c0RVlsWDkyU0k2MnpjWGxl?oc=5",
+      "title": "Monday Is Last Chance to Buy Samsung Shares for Dividend - Seoul Economic Daily",
+      "summary": "Monday Is Last Chance to Buy Samsung Shares for Dividend Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjBWVmZvNm94R3o2VDFkcGcyaFRRZXlwb3hyVzdiN2JHM3lxN3FJeXdRT1NZNXhvVE5TUmh6UVktNHNIazJKQV82Qk9ZYWwzZXU2X01UdzJUQTlnS3BSeGx6RXhPRDJGOHJCM2VsOTh6N0hNcWpwaTVHVDN5R0ZmZ29sX3ZVVjBnX2hOSFdtYVQzZGlPaldjY0VPcmg3QQ?oc=5",
       "source": "Seoul Economic Daily",
-      "published": "2026-12-25T04:00:26+00:00"
+      "published": "2026-12-25T04:00:09+00:00"
     },
     {
       "id": "fbf5f9564261ada1",
@@ -398,30 +518,6 @@
       "published": "2026-12-25T00:53:31+00:00"
     },
     {
-      "id": "1c928cd5d9d94375",
-      "category": "assets",
-      "category_name": "자산",
-      "country": "global",
-      "topic": null,
-      "title": "2027년 금시세 전망…국제 금값 5000달러 되면 한 돈 얼마? - 톱스타뉴스",
-      "summary": "2027년 금시세 전망…국제 금값 5000달러 되면 한 돈 얼마? 톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CMVFKUTNQU1gwLU94ZEtmRHJtcXd4b0k2b28yMFM5M2hibWdGaDA5akJaYjkwVmw0ZDdXWkU0cmFNaFdEdnZoTkZ2RjB5ajlnSTFqc1U4WC1GNmFJcENxZ3dhVDVCYWhwYkRCN0lubGhyZw?oc=5",
-      "source": "톱스타뉴스",
-      "published": "2026-12-25T00:52:49+00:00"
-    },
-    {
-      "id": "2a4cecc6bdf526fd",
-      "category": "assets",
-      "category_name": "자산",
-      "country": "global",
-      "topic": null,
-      "title": "[오늘 금시세] 12월 23일 순금 1돈 얼마? - 금강일보",
-      "summary": "[오늘 금시세] 12월 23일 순금 1돈 얼마? 금강일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00TWk4X1VUMngtOWlvMEtiSElfUDhQWjQ4clh6OWNFcVFJM3NDTlJjakxkOG41NFBIZ1RHNVJEZmYwX04zdGw5cld4QTQtZDFJcjJva2NsX2hXWjNzSnpYT2hTeUh4ekpQOWc?oc=5",
-      "source": "금강일보",
-      "published": "2026-12-25T00:52:28+00:00"
-    },
-    {
       "id": "14ac9e3ca4ff7000",
       "category": "tech",
       "category_name": "기술·산업",
@@ -432,42 +528,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TlloNVYwTWViUjI2dmx6eUhHUV84V3NlcmR0cjFBSm1RY2tBOG8zdWdvd3AwcHAyMGsxaUFVWXE0cUJ3SUI1TFMxZTNla054Q2tacFlLNDNXcXllNlI3OWxIRFhUcU1COG5wNVVxUUctZ9IBdkFVX3lxTE9SdjhKTUZYQmFMUFBMbXljTHI0OGFZaXROck1qaUlQN2x6ZklreDFRbTlRbTVvdndzSS12RllBZzJXb3dnc1RHam42WTRJcHJxNGtTV3RYaktEa1ZySmFYNGszV004MkhnaFVZUHFndVNYbjR3OHc?oc=5",
       "source": "시사저널e",
       "published": "2026-12-25T00:45:00+00:00"
-    },
-    {
-      "id": "096e5d2ac95793d1",
-      "category": "assets",
-      "category_name": "자산",
-      "country": "global",
-      "topic": null,
-      "title": "[오늘의금시세] 오전 금시세·금값시세 상승…미중 무역 갈등에 국제금값 촉각 - 톱스타뉴스",
-      "summary": "[오늘의금시세] 오전 금시세·금값시세 상승…미중 무역 갈등에 국제금값 촉각 톱스타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9td3dDU0tGNUI4MVZmcHJDbHNVeXV1SGpJOEZJOEJwWWFaRkJxU0tJRE9vTkF1Z0UyaWtuaUVwVjh5TklmUTlDLVVrNm9wa1hHWFdoM2oyY0d4Qk9UdzlJeXJLa0xDLUJteEpvSHF3U3hkUQ?oc=5",
-      "source": "톱스타뉴스",
-      "published": "2026-12-25T00:15:43+00:00"
-    },
-    {
-      "id": "b4751845e2436f84",
-      "category": "assets",
-      "category_name": "자산",
-      "country": "global",
-      "topic": null,
-      "title": "금시세·금값 25일 - bnt뉴스",
-      "summary": "금시세·금값 25일 bnt뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mWG1qcThUMTJBd0JUNzdlTzNYN0JSeWthSXhsV1ppX05LU0c4eG1IY3RPWlFiWG8zbkhCOVVqYWhGSnJtWGF1TFA2QzhWdXltelptWXVrUlF5aTUyRXFuM09UdUc?oc=5",
-      "source": "bnt뉴스",
-      "published": "2026-12-25T00:03:28+00:00"
-    },
-    {
-      "id": "ae47f327874822b8",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "美 24일(현지) 다우·S&P·나스닥 동반 상승 마감…크리스마스이브에도 오른 이유 - 네이버 프리미엄콘텐츠",
-      "summary": "美 24일(현지) 다우·S&P·나스닥 동반 상승 마감…크리스마스이브에도 오른 이유 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmNVOHZzZ1hkRUdWVG5NX1FzSUpFYnRBeUFlWkNUNFdXWDlMSDN4dkhqeWNsUXQ0czBrU1FJSnltT3dRbUkyd05IaktQUlRPWTkwaExOVTM2X0llSDA0cTZWVVkzSEJfRno3OFZjaWlHTWpUQV9xUm1tVGlCTXNMeA?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "published": "2026-12-25T00:01:00+00:00"
     },
     {
       "id": "50d897d27270d2ea",
@@ -516,18 +576,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRWIxT042YnN6VkVvT2dvSEs4RU5ZWWJXa2xqZ2xPUl95ZUNLbk9ybDhWbElRNk5nNElaOV94ZG5rVWRKOEZwdl9Lc3kwSmctdGJ3ZlRlNV9mTTZnUVBtZEdtM0FKc1JpSWh4ZDRGNjN1M1B4MGFpVllMTkdGUTg?oc=5",
       "source": "CryptoRank",
       "published": "2026-12-24T22:51:26+00:00"
-    },
-    {
-      "id": "5e34f23bf94d411a",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "S&P500 0.71% 올라 7,430.93… 나스닥·다우 2거래일 연속 상승 - CEO Economy",
-      "summary": "S&P500 0.71% 올라 7,430.93… 나스닥·다우 2거래일 연속 상승 CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XT1QzRFpBQnNWdUxzSWRLVDJiVEJmanROeFBya2Jmblp4Yjl1MUN3al8wSkFOYVVYOTYzbU1yXzNKVWl1VnVsbm80bHBfNDFmS0FzcUd2OXJjUjF5MV9nRjRSZ2xOQUg5bkQwXzI2dw?oc=5",
-      "source": "CEO Economy",
-      "published": "2026-12-24T22:30:00+00:00"
     },
     {
       "id": "304f6406c63ea1ba",
@@ -626,6 +674,18 @@
       "published": "2026-12-24T09:26:43+00:00"
     },
     {
+      "id": "32e52833e504f886",
+      "category": "tech",
+      "category_name": "기술·산업",
+      "country": "global",
+      "topic": "로봇·자율주행",
+      "title": "경상국립대생, AI 로봇 직접 다룬다…‘피지컬 AI’ 실습 - 누리일보",
+      "summary": "경상국립대생, AI 로봇 직접 다룬다…‘피지컬 AI’ 실습 누리일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvUi1XakxmLUNyWmxHbUd1Vm1EWU9xTGN0dFBRalVpTFZuRE1aQmRVM0lyZkRpWEdYZldRc0dYSVNNcVlxb0dZbEhGMzhnMXZCS2lmSGVsQ0dFVW1aTVFFUnNzSy0?oc=5",
+      "source": "누리일보",
+      "published": "2026-12-24T08:50:36+00:00"
+    },
+    {
       "id": "0d95a4a909f95c99",
       "category": "policy",
       "category_name": "정책",
@@ -722,18 +782,6 @@
       "published": "2026-12-24T07:48:41+00:00"
     },
     {
-      "id": "f5a28da2206f5f2e",
-      "category": "tech",
-      "category_name": "기술·산업",
-      "country": "global",
-      "topic": "로봇·자율주행",
-      "title": "경상국립대생, AI 로봇 직접 다룬다…‘피지컬 AI’ 실습 - 미디어투데이",
-      "summary": "경상국립대생, AI 로봇 직접 다룬다…‘피지컬 AI’ 실습 미디어투데이",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqSGY0V18tbmsta2lrOUdyeW1vbDE0X0ZzVVFWSDB2M29TaVBGZGoya1Z5T05uSThKQmt4OUk2MHFBbUtuSzNEeDNn?oc=5",
-      "source": "미디어투데이",
-      "published": "2026-12-24T07:45:00+00:00"
-    },
-    {
       "id": "47073dce9f508286",
       "category": "stock",
       "category_name": "주식",
@@ -770,30 +818,6 @@
       "published": "2026-12-24T06:45:00+00:00"
     },
     {
-      "id": "a91c3461092078b1",
-      "category": "tech",
-      "category_name": "기술·산업",
-      "country": "global",
-      "topic": "로봇·자율주행",
-      "title": "리 오토 CEO 리 샹, 휴머노이드 로봇 참여는 필연적…자율 주행이 우선 과제 - 다나와 자동차",
-      "summary": "리 오토 CEO 리 샹, 휴머노이드 로봇 참여는 필연적…자율 주행이 우선 과제 다나와 자동차",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZQ0xEN1Y3STRqZDZibkdSeEJkSXEteEhWWUtzVGlnTTItQmprZ1FzY0NCajhseVR5Z0NtbGtUVHlZcnNySTJXZnU0V2s?oc=5",
-      "source": "다나와 자동차",
-      "published": "2026-12-24T06:19:50+00:00"
-    },
-    {
-      "id": "9189cc4eb64b0944",
-      "category": "tech",
-      "category_name": "기술·산업",
-      "country": "global",
-      "topic": "로봇·자율주행",
-      "title": "에브리봇, 내년 휴머노이드와 자율주행 로봇 사업화에 집중 - AI 매터스",
-      "summary": "에브리봇, 내년 휴머노이드와 자율주행 로봇 사업화에 집중 AI 매터스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mSkFfNl9STkIybkpxZS1iRl9xQlpFSFFnRzFRWTVqUVF6Q1JOZ3ZJNUx5ekROLWpUOUd5VC1mdWRONGhIQ0lpb19MVkFRMVB6Ri14Xw?oc=5",
-      "source": "AI 매터스",
-      "published": "2026-12-24T06:14:55+00:00"
-    },
-    {
       "id": "0a05c328785b5c40",
       "category": "policy",
       "category_name": "정책",
@@ -806,30 +830,6 @@
       "published": "2026-12-24T05:41:19+00:00"
     },
     {
-      "id": "4488d9c3072063d5",
-      "category": "tech",
-      "category_name": "기술·산업",
-      "country": "global",
-      "topic": "로봇·자율주행",
-      "title": "에브리봇, 내년 AI 로봇 상용화 본격화 - 뉴스핌",
-      "summary": "에브리봇, 내년 AI 로봇 상용화 본격화 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0cFZrN2VYczJVTFVCN05PMVgwcUhTbmpOblFvNm5tQVhZSDlyc0RyVEdvOHlCYXRYM3AtcEVRcVFSUnFqWUd0SVN5aFNXVFd4c0M2NWU3UHc4d3ky?oc=5",
-      "source": "뉴스핌",
-      "published": "2026-12-24T05:33:00+00:00"
-    },
-    {
-      "id": "4b7f17d95da4ae35",
-      "category": "tech",
-      "category_name": "기술·산업",
-      "country": "global",
-      "topic": "배터리·에너지",
-      "title": "[2026결산/배터리] 북미 전기차 빈자리 절반, 전력망이 채웠다 - 스마트비즈",
-      "summary": "[2026결산/배터리] 북미 전기차 빈자리 절반, 전력망이 채웠다 스마트비즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVlZ1NGQyOExVS3BUbzhyZFVuRkc0dEF6dDJjUFFyV3BKTGh1UXBEMjJtVUdDc1h4VGZrWDBKSm5UNV9reTU3WjRVMXBRUzdDNzd1UVNGWDZKNEUxbVBBQ0NZU2RSQUlrSFBXWA?oc=5",
-      "source": "스마트비즈",
-      "published": "2026-12-24T04:44:13+00:00"
-    },
-    {
       "id": "6a28cd9410152f91",
       "category": "policy",
       "category_name": "정책",
@@ -840,162 +840,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vMjdPLWtWUHo3NE5hM1dQMG96SDJycXhWWkFqbW1rRklUUGY5VDBPc0g4bUYzeEUwNUNSMExnbi1BRGt5NV9mNzh4QTdPeGVJdHlCcEhOZlQzQXB2MXNnWGVXZExsNEZS?oc=5",
       "source": "자본시장뉴스",
       "published": "2026-12-24T04:00:00+00:00"
-    },
-    {
-      "id": "fb4ab7a28c9e190d",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "kr",
-      "topic": null,
-      "title": "[친절한 경제] 집값 기대는 꺾이고 금리 걱정은 커졌다…소비심리 석 달째 하락 - https://www.standingout.kr/",
-      "summary": "[친절한 경제] 집값 기대는 꺾이고 금리 걱정은 커졌다…소비심리 석 달째 하락 https://www.standingout.kr/",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vaXBwX2d4anpyaDZzS01oQ0dfMHItV2U3TzlOanl2a3k2WU13NVZCb0NYYjA4QTdRYjdFZ3laRG9rYlFvanQybXFUdEhpbkhwY05sMkI2em4tZ05MTkNMVUF0QXJScDRzMzF3?oc=5",
-      "source": "https://www.standingout.kr/",
-      "published": "2026-12-24T03:35:28+00:00"
-    },
-    {
-      "id": "a113354d95609e35",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "뉴욕증시, 기술주 강세로 하루 만에 반등…다우 5만106.46·나스닥 1.14%↑ - 공감신문",
-      "summary": "뉴욕증시, 기술주 강세로 하루 만에 반등…다우 5만106.46·나스닥 1.14%↑ 공감신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUODZDSUlXamJBQUNLNVBJYzJ2cVY3bFBHZUN0Uk1UdjU3RU5jVGFPbnhGX0UzZ0NJc09qREZPeEdYYk1qQ29mcW1LemhEZS10Wkt0SFNhMm14dFhVV2ZfR1ZJd0d3LTRz?oc=5",
-      "source": "공감신문",
-      "published": "2026-12-24T02:17:02+00:00"
-    },
-    {
-      "id": "731b4771a165f6f4",
-      "category": "economy",
-      "category_name": "경제",
-      "country": "global",
-      "topic": null,
-      "title": "Korea Weighs Moving Central Bank to Sejong, Stoking Rating Fears - Seoul Economic Daily",
-      "summary": "Korea Weighs Moving Central Bank to Sejong, Stoking Rating Fears Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0pBRFo2WmViSFZKdlFJZnpEVVU5cEw5TzFRWTRiV3BIYlp2UUdYNk1XcktJMklDaFBrci1KMlYzZzYyaGgxN2tjT0prNFA2d2FZSXhXOXdrdlFXQThsTGJSX3g4QnAwcHJDaldiZVo0M2lyRmlPMzJOY0Z3bHNaM1UxWmNDY0VLUTVWOVNJS2loVHhscllsdWdwb29McWxv?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-24T01:21:16+00:00"
-    },
-    {
-      "id": "1f0a2d34833a94cf",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "kr",
-      "topic": null,
-      "title": "내년 저축은행·상호금융 대출 금리 상한 최대 0.7%p 오른다 - Chosunbiz",
-      "summary": "내년 저축은행·상호금융 대출 금리 상한 최대 0.7%p 오른다 Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZl9CWGVDeTdtZXlvR21YUGJXbEtsUXRUXzFDdTlWbnJpUURnVjNrVkwtb2tsWmpKN3hLaW5OSzY5VUI0aVJfZWlJRFNLM3pETHMzODc3TGhqV3pRcWxSa0xDQTczSzRQRk9qMGVlM3FEVi1FZHNraTh6NmVjQ3Ryd9IBlAFBVV95cUxOMWoySmhGbDVBbFdVRy1RbncxWkF2ZWl2X2tMdlAzR3FDWVo5SU04RDVweTNQVmFZWHBPNXc5bFBDNkpiZURBQ2VzdXNZWW92ZFItRWZGazE4blFRUGdlVmx4NkVfSWo3VjMteHdGdDZsbGdRYndJVUZnRDRmWDZQNnZlaERPUWNVYmd0dWdfU0dSOHB6?oc=5",
-      "source": "Chosunbiz",
-      "published": "2026-12-24T01:00:00+00:00"
-    },
-    {
-      "id": "9dc3db1831fdd5a5",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "global",
-      "topic": null,
-      "title": "Korean FM Tells Rubio Trade Surplus Backs U.S. Advanced Industry Growth - Seoul Economic Daily",
-      "summary": "Korean FM Tells Rubio Trade Surplus Backs U.S. Advanced Industry Growth Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOFRqWHpXZVVoN0U2RmNmYTVqeEV2amNEcTgzNU9pSG45dEx4QzlkeFhuc2VWY3o5aFZMQzVZeHUyeXlCWVE1UlRiSy15WTZ2UzRMSFdycG1jOXlDQ2Z3RTE4VU02c1g4YTdiaDFMTTJMTnFObmdNSVoyVmFlQXBDM25Bd3IxbFpzZTM3R0JucUt1TWtUYUVKbnJsb20?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-24T00:50:22+00:00"
-    },
-    {
-      "id": "0b433ce556bafdad",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "[미장 브리핑] 뉴욕증시, 다우 상승... S&P 500 강세 - 센머니",
-      "summary": "[미장 브리핑] 뉴욕증시, 다우 상승... S&P 500 강세 센머니",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNTXZJbWM3cWJfV2o4bk9jM0p3Y3NwblBVTXptYV84T1hZZzNlNjFIaDYxMTFHVkVMT3ZWX3N3aWtvRG9kcUFGY0pIT2k3TVo5REI0NXBvVFd4ak9LUDZpM3l2MlpqSld0TUtKbg?oc=5",
-      "source": "센머니",
-      "published": "2026-12-24T00:10:46+00:00"
-    },
-    {
-      "id": "47c0c03c473004fc",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "kr",
-      "topic": null,
-      "title": "한은 ‘이전 시기’ 협의 통해 결정…노조 “정부가 뒤통수 쳤다” - 한겨레",
-      "summary": "한은 ‘이전 시기’ 협의 통해 결정…노조 “정부가 뒤통수 쳤다” 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PTnZKM011RFVZWG9LSm9ibG9rVlFIMXBhWk5ZaFhPOE0wUzFHVjVOMmh0eHBGYXFJWUI1dDNqdVU0TkJRVWdRdC1kZDRqOHExakpDZ2xGSThULWtBaWRmbFVsTEhWc211WU4tX1RvVzBSdw?oc=5",
-      "source": "한겨레",
-      "published": "2026-12-23T23:55:00+00:00"
-    },
-    {
-      "id": "7f79ffb0b0f4165b",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "kr",
-      "topic": null,
-      "title": "좌파 정부 공기업 지방 이전 강행 - 정치 논리에 갇힌 경제의 비명 > 한국은행마저 세종행 거론 = 금융 허브 무너뜨리는 자충수 - 데일리머니",
-      "summary": "좌파 정부 공기업 지방 이전 강행 - 정치 논리에 갇힌 경제의 비명 > 한국은행마저 세종행 거론 = 금융 허브 무너뜨리는 자충수 데일리머니",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHT1h6WnFlS0xValllLTF2SERkSmw5UjBBMFZzRlNycUpBNGszcldSQkhVU0psY0tqRGNBZHZSblB5a1ZQeFk1VWlWT1VUNkZ3UWVsM1dzdnZyZDZpb3FlWGdRYVpNS0VOcFZCelZITnduQmc?oc=5",
-      "source": "데일리머니",
-      "published": "2026-12-23T23:00:00+00:00"
-    },
-    {
-      "id": "107ea32322122936",
-      "category": "policy",
-      "category_name": "정책",
-      "country": "kr",
-      "topic": null,
-      "title": "한은 세종행, 산은 서울 잔류…금융기관 엇갈린 운명 - 미래경제",
-      "summary": "한은 세종행, 산은 서울 잔류…금융기관 엇갈린 운명 미래경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pM0tmWHdFV0NjdWFKcTliWmh5VWVxNWhtamp1aERua2Ywck5rXzVLTHFrU3l4enRvbzNNcFZFRVQxQWhZODVHeXNKWXliSzZtSThESHI4Qy1yRkFiMG1UOThIUXlzTzdUZXVSdA?oc=5",
-      "source": "미래경제",
-      "published": "2026-12-23T22:45:00+00:00"
-    },
-    {
-      "id": "453ec574301b675b",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "기술주 반등에 뉴욕증시 상승…나스닥 1.14% 올라 - 재경일보",
-      "summary": "기술주 반등에 뉴욕증시 상승…나스닥 1.14% 올라 재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QWFhXQnRzVVVub1RVbjhaSmxaMG9rV1BvN1pzMmRyT1RVaUpTVktHcmpQUF9mYV9PRy1BX1BUbDhnSVhNMjdIVW1vUQ?oc=5",
-      "source": "재경일보",
-      "published": "2026-12-23T21:37:00+00:00"
-    },
-    {
-      "id": "b8662b37ee3c99b8",
-      "category": "economy",
-      "category_name": "경제",
-      "country": "global",
-      "topic": null,
-      "title": "Financial Agency Relocation Driven by Politics Sidelines Crisis Readiness - Seoul Economic Daily",
-      "summary": "Financial Agency Relocation Driven by Politics Sidelines Crisis Readiness Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTl3WVNKY1JUZG5jQW1JS2tDWEpsdlNLRjNwbkd0Nm9qSDVjR2M5ek9GcWdESGNLR2ZuNUR4OVg2SVdISnBORE5YaFp5SE95djNWdlVvQ0NNaU0xN29jZ2hnbXVtMXNmZlhxbDNja083OGh5WDM0dW5DdDgtcVo2N0NBZEhrMTBudnZna1kzY3dLZjFfdE02NVhzbmo1NVE?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-23T15:01:21+00:00"
-    },
-    {
-      "id": "531f19a32654be09",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "us",
-      "topic": null,
-      "title": "[속보]미국 뉴욕증시, 다우 5만선 눈앞…나스닥·S&P500은 약세 - CBC뉴스",
-      "summary": "[속보]미국 뉴욕증시, 다우 5만선 눈앞…나스닥·S&P500은 약세 CBC뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ibVBPbHRRNFkwa1ItZ3NoUnRSSHMxM2RaaUJtMUE2dkwwUV9WQ3A1UmRfVlg3STJyR2VVclpiRW9hbmhyQUNOdmc2cWhRLURHeUQwWXVoSGRYNElIUlJpdXo3RmNWdjBo?oc=5",
-      "source": "CBC뉴스",
-      "published": "2026-12-23T15:00:00+00:00"
-    },
-    {
-      "id": "3c65c780b9355eac",
-      "category": "stock",
-      "category_name": "주식",
-      "country": "kr",
-      "topic": null,
-      "title": "Korean Game Firms Turn to Developers to Lead New Title Push - Seoul Economic Daily",
-      "summary": "Korean Game Firms Turn to Developers to Lead New Title Push Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lOM25xdzhJR0ZnMVJQYUlwVFp0ejEzTnVWcXhKY2YydU5UNmhRUW9pellBdjdONVVsTExUWnAxbmVhbVNuVmY4UVpuWFFoMFFTTkdmYnU5T1p5RkpIYjQ3SU9KY0RreXJHZ0wxQ3VMNHJhZHh4SzdheHVQNzl5UERWZmZ4czJXWnBKSXVBVVNwVWpFdjdtZ0RRUGFlLWJXVE1DRw?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "2026-12-23T08:37:43+00:00"
     }
   ],
   "collection_errors": []
