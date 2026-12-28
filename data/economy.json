@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27 11:41 KST",
-  "generated_at_utc": "2026-12-27T02:41:21.471991+00:00",
-  "collection_date": "2026-12-27",
+  "updated_at": "2026-12-28 11:57 KST",
+  "generated_at_utc": "2026-12-28T02:57:44.388862+00:00",
+  "collection_date": "2026-12-28",
   "source_count": 2,
   "success_count": 9,
   "error_count": 0,
@@ -16,17 +16,17 @@
       "frequency_name": "일간",
       "unit": "연 %",
       "latest": {
-        "date": "20260921",
+        "date": "20260922",
         "value": 3.0,
         "unit": "연%"
       },
       "previous_observation": {
-        "date": "20260920",
+        "date": "20260921",
         "value": 3.0,
         "unit": "연%"
       },
       "change_from_previous": {
-        "reference_date": "20260920",
+        "reference_date": "20260921",
         "reference_value": 3.0,
         "difference": 0.0,
         "percent_change": 0.0,
@@ -34,7 +34,7 @@
         "difference_label": "%p"
       },
       "year_over_year": {
-        "reference_date": "20250921",
+        "reference_date": "20250922",
         "reference_value": 2.5,
         "difference": 0.5,
         "percent_change": 20.0,
@@ -45,11 +45,6 @@
       "freshness_status": "check_update",
       "freshness_limit_days": 14,
       "observations": [
-        {
-          "date": "20231227",
-          "value": 3.5,
-          "unit": "연%"
-        },
         {
           "date": "20231228",
           "value": 3.5,
@@ -5044,6 +5039,11 @@
           "date": "20260921",
           "value": 3.0,
           "unit": "연%"
+        },
+        {
+          "date": "20260922",
+          "value": 3.0,
+          "unit": "연%"
         }
       ],
       "status": "success"
@@ -5058,40 +5058,35 @@
       "frequency_name": "일간",
       "unit": "원",
       "latest": {
+        "date": "20261228",
+        "value": 1335.4,
+        "unit": "원"
+      },
+      "previous_observation": {
         "date": "20261224",
         "value": 1338.2,
         "unit": "원"
       },
-      "previous_observation": {
-        "date": "20261223",
-        "value": 1337.6,
-        "unit": "원"
-      },
       "change_from_previous": {
-        "reference_date": "20261223",
-        "reference_value": 1337.6,
-        "difference": 0.6,
-        "percent_change": 0.0449,
+        "reference_date": "20261224",
+        "reference_value": 1338.2,
+        "difference": -2.8,
+        "percent_change": -0.2092,
         "unit": "원",
         "difference_label": "원"
       },
       "year_over_year": {
-        "reference_date": "20251224",
-        "reference_value": 1483.4,
-        "difference": -145.2,
-        "percent_change": -9.7883,
+        "reference_date": "20251226",
+        "reference_value": 1460.6,
+        "difference": -125.2,
+        "percent_change": -8.5718,
         "unit": "원",
         "difference_label": "원"
       },
-      "observation_age_days": 3,
+      "observation_age_days": 0,
       "freshness_status": "normal",
       "freshness_limit_days": 14,
       "observations": [
-        {
-          "date": "20231227",
-          "value": 1296.8,
-          "unit": "원"
-        },
         {
           "date": "20231228",
           "value": 1294.4,
@@ -8746,6 +8741,11 @@
           "date": "20261224",
           "value": 1338.2,
           "unit": "원"
+        },
+        {
+          "date": "20261228",
+          "value": 1335.4,
+          "unit": "원"
         }
       ],
       "status": "success"
@@ -8785,15 +8785,10 @@
         "unit": "연%",
         "difference_label": "%p"
       },
-      "observation_age_days": 3,
+      "observation_age_days": 4,
       "freshness_status": "normal",
       "freshness_limit_days": 14,
       "observations": [
-        {
-          "date": "20231227",
-          "value": 3.22,
-          "unit": "연%"
-        },
         {
           "date": "20231228",
           "value": 3.154,
@@ -12487,7 +12482,7 @@
         "unit": "2020=100",
         "difference_label": "2020=100"
       },
-      "observation_age_days": 56,
+      "observation_age_days": 57,
       "freshness_status": "normal",
       "freshness_limit_days": 65,
       "observations": [
@@ -12830,7 +12825,7 @@
         "unit": "%",
         "difference_label": "%p"
       },
-      "observation_age_days": 56,
+      "observation_age_days": 57,
       "freshness_status": "normal",
       "freshness_limit_days": 65,
       "observations": [
@@ -13173,7 +13168,7 @@
         "unit": "지수",
         "difference_label": "지수"
       },
-      "observation_age_days": 56,
+      "observation_age_days": 57,
       "freshness_status": "normal",
       "freshness_limit_days": 65,
       "observations": [
@@ -13511,7 +13506,7 @@
         "unit": "%",
         "difference_label": "%p"
       },
-      "observation_age_days": 56,
+      "observation_age_days": 57,
       "freshness_status": "normal",
       "freshness_limit_days": 65,
       "observations": [
@@ -13849,15 +13844,10 @@
         "unit": "%",
         "difference_label": "%p"
       },
-      "observation_age_days": 5,
+      "observation_age_days": 6,
       "freshness_status": "normal",
       "freshness_limit_days": 7,
       "observations": [
-        {
-          "date": "2021-12-28",
-          "value": 1.49,
-          "unit": "%"
-        },
         {
           "date": "2021-12-29",
           "value": 1.55,
@@ -20122,7 +20112,7 @@
         "unit": "십억 달러",
         "difference_label": "십억 달러"
       },
-      "observation_age_days": 179,
+      "observation_age_days": 180,
       "freshness_status": "check_update",
       "freshness_limit_days": 150,
       "observations": [
